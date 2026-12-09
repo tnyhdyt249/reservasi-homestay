@@ -1,0 +1,1 @@
+<img src="{{ asset('images/logo_homestay.png') }}" alt="Logo Homestay" style="height: 500px; width: auto; object-fit: contain; display: block; margin: 0 auto;">
