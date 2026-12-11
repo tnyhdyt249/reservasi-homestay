@@ -1,10 +1,8 @@
 # Sistem Informasi Reservasi Hotel & Homestay — Tonni Homstey
-**Nama**: Tonni Hidayat 
-**NIM**: 231011403521 
-**Kelas**: 07TPLP023
+**Nama**: Tonni Hidayat |**NIM**: 231011403521 |**Kelas**: 07TPLP023
 
 
-#Deskripsi
+# Deskripsi
 Aplikasi web sistem informasi reservasi hotel dan homestay berbasis **Laravel 13**, **MySQL**, dan **Bootstrap 5**. Aplikasi ini dirancang bergaya *company profile* yang mendigitalisasi proses pencarian ketersediaan kamar, pemesanan online (*anti-double booking*), pengelolaan data kamar, transaksi *check-in/check-out*, hingga pencetakan laporan okupansi dalam format PDF.
 
 ## Fitur Utama & Hak Akses (Role)
